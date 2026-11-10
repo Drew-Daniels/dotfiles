@@ -20,11 +20,23 @@
       "command": [
         "npx",
         "-y",
-        "firecrawl-mcp"
+        "firecrawl-mcp@latest"
       ],
       "enabled": true,
       "environment": {
         "FIRECRAWL_API_KEY": "{env:FIRECRAWL_API_KEY}"
+      },
+      "type": "local"
+    },
+    "hawk": {
+      "command": [
+        "/Users/drew/.local/bin/hawk-mcp",
+        "--tools",
+        "all"
+      ],
+      "enabled": true,
+      "environment": {
+        "HAWK_ENGINE": "camoufox"
       },
       "type": "local"
     },
