@@ -4,7 +4,6 @@
 # Base directory for project discovery (supports ~ expansion).
 project_dirs:
   - ~/projects
-  - ~/docs
 
 # Fuzzy finder backend: fzf or gum.
 picker: fzf
@@ -29,9 +28,6 @@ default_session:
     - name: editor
       layout: tiled
       panes:
-        - nvim
-        - ""
-        - ""
         - ""
     - name: shell
       panes:
@@ -40,25 +36,13 @@ default_session:
 # Named groups for batch operations (e.g. nux @work).
 groups:
   all:
-    - plumb
     - nux
-    - studious
   home:
-    - grotto
-    - findathing+
-    - reprise+
-    - ocarina+
-    - neufm+
     - towncrier
-    - whostheboss
-  work:
-    - interoperability+
-    - mirth+
-    - lore+
-  work-lite:
-    - interoperability+
-    - mirth-configs
-    - mirth-pipeline
-    - mirth-integration
-    - mirth-client
-    - mirth-cli
+    - owl
+    - hawk
+    - hive
+    - nnx
+    - blockr
+    - tusk
+    - fyi
