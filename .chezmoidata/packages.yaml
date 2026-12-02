@@ -197,6 +197,7 @@ homebrew_home_head_brews:
   - taglib
 
 homebrew_home_brews:
+  - onnxruntime
   - mdbtools
   - hcloud
   - b2-tools
