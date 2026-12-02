@@ -37,7 +37,7 @@ default_session:
 groups:
   all:
     - nux
-  home:
+  tc:
     - towncrier
     - owl
     - hawk
@@ -46,3 +46,4 @@ groups:
     - blockr
     - tusk
     - fyi
+    - wren
