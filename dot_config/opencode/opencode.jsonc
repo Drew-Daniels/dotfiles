@@ -26,7 +26,8 @@
       "type": "local"
     },
   },
-  "model": "anthropic/claude-opus-4-6",
+  // "model": "anthropic/claude-opus-4-6",
+  "model": "zai-coding-plan/glm-5.3",
   // Clobbers context
   "lsp": false,
 }
