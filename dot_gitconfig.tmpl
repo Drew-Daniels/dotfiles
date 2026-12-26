@@ -11,6 +11,10 @@
   excludesFile = ~/.config/git/ignore
 [credential]
 	helper = cache --timeout 21600 # 6 hours
+[credential "https://github.com"]
+	helper = oauth
+	oauthClientSecret = 0d79f7566f57fd31c9118895d8c9b4bf368a3573
+[credential "https://gitlab.com"]
 	helper = oauth
 [interactive]
   diffFilter = delta --color-only
@@ -81,5 +85,6 @@
 	active = true
 {{ if eq .homeOrWork "work" -}}
 [credential "https://gitlab.webpt.com"]
+  helper = oauth
   oauthClientId = 5880d8a00018f02dd8fd56f2161f4879ec5219675c4786660013fb0ae24c8cb8
 {{- end -}}
